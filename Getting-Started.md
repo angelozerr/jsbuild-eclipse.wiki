@@ -45,6 +45,8 @@ If your project is converter to Tern project and you have selected the well tern
 
 ![Add Gruntfile In Build Explorer With Drag Drop](images/AddGruntfileInBuildExplorerWithDragDrop.png)
 
+If your Gruntfile.js, gulpfile.js is not inserted in the view or if the view doesn't display your targets, please check your project is a tern project which have grunt / gulp tern module.
+
 ### Navigate to the task definition
 
 You can navigate to the task definition by using the contextual menu **Open With** : 
