@@ -1,1 +1,1 @@
-Welcome to the jsbuild-eclipse wiki!
+Welcome to the grunt-eclipse wiki!
