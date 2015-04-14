@@ -41,7 +41,7 @@ You can see Grunt / Gulp tasks in a tree to open it and run it :
   
 ![Run As - Project Explorer](images/RunAsFromProjectExplorer.png)
   
-  * or with custom [Build Explorer](#buil-explorer) view :
+  * or with custom [Build Explorer](#build-explorer) view :
 
 ![Run As - Build Explorer](images/ExecuteTask.png)
 
