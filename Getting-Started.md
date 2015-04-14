@@ -33,13 +33,31 @@ If you open a Gruntfile.js / gulpfile.js, you will benefit with completion :
 
 ![Grunt completion](images/GruntCompletion.png)
 
-## Build Explorer
+## Running tasks
+
+You can see Grunt / Gulp tasks in a tree to open it and run it :
+
+  * with standard **Project Explorer** view : 
+  
+![Run As - Project Explorer](images/RunAsFromProjectExplorer.png)
+  
+  * with custom **Build Explorer** view :
+
+![Run As - Build Explorer](images/ExecuteTask.png)
+
+### Project Explorer
+
+If your file is name with Gruntfile.js or gulpfile.js and you have converted your project to tern and check teh well tern plugin (grunt or gulp), you can expand the tree of teh Gruntfile.js / gulpfile.js to see in the tree the tasks that you can open it or run it :  
+
+![Run As - Project Explorer](images/RunAsFromProjectExplorer.png)
+
+### Build Explorer
 
 To open **Build Explorer** view, you must go at **Window / Show View / Others...** and select **JavaScript / Build Explorer** menu item : 
 
 ![Show View Build Explorer](images/ShowViewBuildExplorer.png)
 
-### Add Gruntfile.js / gulpfile.js
+#### Add Gruntfile.js / gulpfile.js
 
 If your project is converter to Tern project and you have selected the well tern modules (grunt or gulp), you can add your file Gruntfile.js or gulpfile.js to the Build Explorer by dragging / drop the file from the Project Explorer to the Build Explorer (or use the **Add Buildfiles** button, the first button of the view) : 
 
@@ -47,17 +65,17 @@ If your project is converter to Tern project and you have selected the well tern
 
 If your Gruntfile.js, gulpfile.js is not inserted in the view or if the view doesn't display your targets, please check your project is a tern project which have grunt / gulp tern module.
 
-### Navigate to the task definition
+#### Navigate to the task definition
 
 You can navigate to the task definition by using the contextual menu **Open With** : 
 
 ![Open with](images/OpenWith.png)
 
-### Execute task
+#### Execute task
 
 To execute task, you must double click on a task of the tree.
 
-#### Prerequisite
+##### Prerequisite
 
 You must install client : 
 
@@ -67,7 +85,7 @@ npm install -g grunt-cli
 
  * for gulp : 
 
-#### In action
+##### In action
   
 When you double click on a task, it creates an Eclipse launch and the result is displayed in the Console View : 
 
