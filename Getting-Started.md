@@ -47,7 +47,7 @@ You can see Grunt / Gulp tasks in a tree to open it and run it :
 
 ### Project Explorer
 
-If your file is name with Gruntfile.js or gulpfile.js and you have converted your project to tern and check teh well tern plugin (grunt or gulp), you can expand the tree of the Gruntfile.js / gulpfile.js to see in the tree the tasks that you can open it or run it :  
+If your file is named with Gruntfile.js or gulpfile.js and you have converted your project to tern and check teh well tern plugin (grunt or gulp), you can expand the tree of the Gruntfile.js / gulpfile.js to see in the tree the tasks that you can open it or run it :  
 
 ![Run As - Project Explorer](images/RunAsFromProjectExplorer.png)
 
