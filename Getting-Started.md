@@ -37,11 +37,11 @@ If you open a Gruntfile.js / gulpfile.js, you will benefit with completion :
 
 You can see Grunt / Gulp tasks in a tree to open it and run it :
 
-  * with standard **Project Explorer** view : 
+  * with standard [Project Explorer](#project-explorer) view : 
   
 ![Run As - Project Explorer](images/RunAsFromProjectExplorer.png)
   
-  * with custom **Build Explorer** view :
+  * or with custom [Build Explorer](#buil-explorer) view :
 
 ![Run As - Build Explorer](images/ExecuteTask.png)
 
