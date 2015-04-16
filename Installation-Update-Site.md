@@ -3,7 +3,7 @@
 JavaSCript Build Eclipse provides 2 Update Site for install it :
 
  * use http://oss.opensagres.fr/jsbuild-eclipse/0.9.0/ if you wish to install the last release.
- * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.10.0-SNAPSHOT/ if you wish to install the current version which is not released.  
+ * use http://oss.opensagres.fr/jsbuild-eclipse/0.10.0-SNAPSHOT/ if you wish to install the current version which is not released.  
 
 ## 0.10.0-SNAPSHOT (snapshot)
 
