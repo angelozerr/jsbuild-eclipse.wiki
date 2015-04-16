@@ -1,0 +1,1 @@
+See https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started
