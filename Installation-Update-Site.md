@@ -15,4 +15,4 @@ See [New and Noteworthy](https://github.com/angelozerr/jsbuild-eclipse/wiki/New-
 
 Update site for 0.9.0 is available at http://oss.opensagres.fr/jsbuild-eclipse/0.9.0/
 
-See [New and Noteworthy](https://github.com/angelozerr/jsbuild-eclipsewiki/New-and-Noteworthy-0.9.0) for more information.
+See [New and Noteworthy](https://github.com/angelozerr/jsbuild-eclipse/wiki/New-and-Noteworthy-0.9.0) for more information.
