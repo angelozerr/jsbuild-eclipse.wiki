@@ -2,12 +2,16 @@
 
 JavaSCript Build Eclipse provides 2 Update Site for install it :
 
- * use http://oss.opensagres.fr/jsbuild-eclipse/1.0.0/ if you wish to install the last release.
- * use http://oss.opensagres.fr/jsbuild-eclipse/1.1.0-SNAPSHOT/ if you wish to install the current version which is not released.  
+ * use http://oss.opensagres.fr/jsbuild-eclipse/1.1.0/ if you wish to install the last release.
+ * use http://oss.opensagres.fr/jsbuild-eclipse/1.2.0-SNAPSHOT/ if you wish to install the current version which is not released.  
 
-## 1.1.0-SNAPSHOT (snapshot)
+## 1.2.0-SNAPSHOT (snapshot)
 
-Update site for 1.0.1-SNAPSHOT is available at http://oss.opensagres.fr/jsbuild-eclipse/1.1.0-SNAPSHOT/
+Update site for 1.2.0-SNAPSHOT is available at http://oss.opensagres.fr/jsbuild-eclipse/1.2.0-SNAPSHOT/
+
+## 1.1.0 at 11/09/2015 (released)
+
+Update site for 1.0.1 is available at http://oss.opensagres.fr/jsbuild-eclipse/1.1.0/
 
 ## 1.0.0 at 09/01/2015 (released)
 
